@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Rutino</title>
+    <style>
+        :root {
+            --bg-color: #0B0F19;
+            --surface-color: #161B2A;
+            --primary-glow: #5465FF;
+            --text-main: #E2E8F0;
+            --text-muted: #94A3B8;
+            --border-color: #26314F;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--surface-color);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 10px 30px rgba(84, 101, 255, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .logo-glow {
+            font-size: 48px;
+            margin-bottom: 10px;
+            display: inline-block;
+            text-shadow: 0 0 20px rgba(84, 101, 255, 0.6);
+        }
+
+        h1 {
+            color: #FFFFFF;
+            font-size: 32px;
+            margin: 0 0 10px 0;
+            letter-spacing: 0.5px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            color: #FFFFFF;
+            font-size: 20px;
+            margin-top: 30px;
+            border-left: 4px solid var(--primary-glow);
+            padding-left: 12px;
+        }
+
+        p, ul {
+            color: var(--text-main);
+            font-size: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight-box {
+            background-color: rgba(84, 101, 255, 0.08);
+            border: 1px dashed var(--primary-glow);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 25px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            body { padding: 20px 10px; }
+            .container { padding: 20px; border-radius: 12px; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo-glow">🔄</div>
+            <h1>RUTINO</h1>
+            <div class="subtitle">Privacy Policy</div>
+            <p style="color: var(--text-muted); font-size: 13px; margin-top: 10px;">Last Updated: May 2026</p>
+        </div>
+
+        <p>Welcome to <strong>Rutino: Habit & Routine Tracker</strong>. We respect your privacy and are committed to protecting it through absolute transparency. This Privacy Policy explains our structural approach regarding user data handling.</p>
+
+        <div class="highlight-box">
+            <p>🛡️ Zero Cloud Storage Rule: Rutino is a 100% offline, privacy-first mobile ecosystem. We do not use servers, cloud databases, or remote trackers. Your personal configuration and habit analytics never leave your physical device.</p>
+        </div>
+
+        <h2>1. Information We Collect (Or Don't Collect)</h2>
+        <p>Because Rutino operates entirely locally, we do not require any registration, email login, or profile setup to function. Consequently:</p>
+        <ul>
+            <li><strong>No Personal Data:</strong> We do not collect names, email addresses, phone numbers, or structural identities.</li>
+            <li><strong>No Tracking Analytics:</strong> We do not integrate heavy third-party behavioral trackers or tracking scripts that monitor your user journey.</li>
+        </ul>
+
+        <h2>2. Device Hardware Permissions Used</h2>
+        <p>To deliver advanced automated wellness features completely offline, Rutino utilizes native device architecture handles with explicit user consent:</p>
+        <ul>
+            <li><strong>Physical Activity / Pedometer Sensor:</strong> Used exclusively to stream live active steps, calculate delta distance, and track active calories locally inside your active dashboard.</li>
+            <li><strong>Device Inactivity & Usage Access (UsageStatsManager):</strong> Used to measure total daily device screen runtime to prevent phone addiction (Digital Detox feature) and mathematically analyze screen lock states to estimate safe sleep recovery windows.</li>
+            <li><strong>High-Priority Alerts & Full-Screen Intent:</strong> Used to bypass silent modes for critical automated user habits like bedtime countdown reminders and morning focus synchronization.</li>
+        </ul>
+
+        <h2>3. Data Storage & Lightweight Cleanup Window</h2>
+        <p>All data processed by the application is securely stored inside an encrypted local local NoSQL storage instance (Hive database architecture) on your device memory partition. To maintain high system performance and prevent local space accumulation, Rutino leverages a rolling 7-day storage window, meaning historical entry dumps overwrite themselves automatically to protect local storage capacity.</p>
+
+        <h2>4. Third-Party Services</h2>
+        <p>Our app does not display targeted advertising and does not share any analytical data vectors with third parties. Your data cannot be sold, rented, or distributed under any circumstances because it remains completely inaccessible to us.</p>
+
+        <h2>5. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy periodically to align with native OS security adjustments. Any changes are effective immediately upon app version updates on the Google Play Store.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions or feedback regarding our local offline architecture, feel free to reach out to our team directly via email.</p>
+
+        <div class="footer">
+            &copy; 2026 Rutino: Habit & Routine Tracker. Built for Absolute Discipline.
+        </div>
+    </div>
+
+</body>
+</html>
